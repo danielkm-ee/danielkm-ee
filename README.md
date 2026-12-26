@@ -54,7 +54,7 @@ Single-cell lithium-ion battery charger PCB — an early exercise in power circu
 
 > Reinforcement learning for spiking neural networks
 
-Spiking neural network (SNN) research from my time at PSU's Teuscher Lab. Training neuromorphic RL agents to solve foraging tasks (Santa Fe Trail problem), with a focus on evaluating novel learning algorithms for SNN architectures. Related work contributed to a peer-reviewed publication in the 2024 Teuscher Lab Proceedings.
+Spiking neural network (SNN) research from my time at PSU's Teuscher Lab. Training neuromorphic RL agents to solve foraging tasks (Santa Fe Trail problem), with a focus on evaluating novel learning algorithms for SNN architectures. Related work contributed to a publication in the 2024 Teuscher Lab Proceedings.
 
 **Stack:** Python · PyTorch · PyGame
 
